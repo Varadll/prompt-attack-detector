@@ -1,7 +1,7 @@
 # Prompt attack detector
 
 Qwen3.5 0.8B fine tuned with LoRA to label a message ATTACK or SAFE.
-7,335 training messages, about 20 minutes on one RTX 5090.
+7,335 training messages on one RTX 5090.
 
 ![Summary](charts/1_main_card.png)
 
