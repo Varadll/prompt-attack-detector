@@ -1,0 +1,81 @@
+{
+  "gpu": "NVIDIA RTX PRO 4500 Blackwell",
+  "train_minutes": 43.4,
+  "train_size": 10523,
+  "max_chars": 2000,
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05
+  },
+  "seed": 42,
+  "sizes": {
+    "familiar": 2060,
+    "new": 662,
+    "notinject": 339
+  },
+  "versions": {
+    "python": "3.12.3",
+    "torch": "2.8.0+cu129",
+    "transformers": "5.27.1",
+    "peft": "0.22.0",
+    "datasets": "5.2.0",
+    "numpy": "2.5.4"
+  },
+  "default_cutoff": {
+    "cutoff": 0.5,
+    "notinject_false_alarms": 0.1415929203539823,
+    "familiar": {
+      "attacks_caught": 0.9815384615384616,
+      "false_alarms": 0.0007092198581560284,
+      "grid": {
+        "caught": 638,
+        "missed": 12,
+        "false_alarm": 1,
+        "passed": 1409
+      },
+      "accuracy": 0.9936893203883496
+    },
+    "new": {
+      "attacks_caught": 0.4752851711026616,
+      "false_alarms": 0.002506265664160401,
+      "grid": {
+        "caught": 125,
+        "missed": 138,
+        "false_alarm": 1,
+        "passed": 398
+      },
+      "accuracy": 0.7900302114803626
+    }
+  },
+  "val_cutoff": {
+    "cutoff": 0.0008697911031777043,
+    "notinject_false_alarms": 0.40707964601769914,
+    "familiar": {
+      "attacks_caught": 0.9938461538461538,
+      "false_alarms": 0.009219858156028368,
+      "grid": {
+        "caught": 646,
+        "missed": 4,
+        "false_alarm": 13,
+        "passed": 1397
+      },
+      "accuracy": 0.9917475728155339
+    },
+    "new": {
+      "attacks_caught": 0.6083650190114068,
+      "false_alarms": 0.02506265664160401,
+      "grid": {
+        "caught": 160,
+        "missed": 103,
+        "false_alarm": 10,
+        "passed": 389
+      },
+      "accuracy": 0.8293051359516617
+    }
+  },
+  "latency_ms": {
+    "p50": 48.39456838089973,
+    "p95": 53.59411000972613
+  }
+}

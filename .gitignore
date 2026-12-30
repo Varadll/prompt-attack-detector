@@ -3,3 +3,4 @@ __pycache__/
 detector/
 hf/
 *.json
+!results/*.json

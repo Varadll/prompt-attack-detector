@@ -1,0 +1,28 @@
+{
+  "note": "Typed in from the round 1 notebook output, rounded to one decimal.",
+  "gpu": "NVIDIA RTX 5090",
+  "train_minutes": 19.9,
+  "train_size": 7335,
+  "default_cutoff": {
+    "cutoff": 0.5,
+    "notinject_false_alarms": 0.204,
+    "familiar": {
+      "attacks_caught": 0.983,
+      "false_alarms": 0.001
+    },
+    "new": {
+      "attacks_caught": 0.217,
+      "false_alarms": 0.008,
+      "grid": {
+        "caught": 57,
+        "missed": 206,
+        "false_alarm": 3,
+        "passed": 396
+      }
+    }
+  },
+  "latency_ms": {
+    "p50": 30.5,
+    "p95": 32.9
+  }
+}
